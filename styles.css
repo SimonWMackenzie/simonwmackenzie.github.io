@@ -133,7 +133,7 @@ small{font-size:inherit}
 .research-programme-grid>.research-item:not(.research-programme)>p+p{margin-top:12px}
 /* The header menu has nine items since 22 November 2026 (Contact). Measured widths: the name is 196 px and the menu 603 px at the tighter spacing (683 px at the wider one).
    The menu keeps the tighter spacing up to 1060 px; between 651 and 960 px the header stacks, as it already does on phones; and up to 700 px the items sit a little closer, so that the menu stays on one line. */
-@media(max-width:1060px){.navigation{gap:17px}}
-@media(min-width:651px) and (max-width:960px){.masthead{align-items:flex-start;flex-direction:column;gap:12px;padding:20px 0 16px}.navigation{justify-content:flex-start;gap:9px 17px}}
-@media(min-width:651px) and (max-width:700px){.navigation{gap:9px 12px}}
+@media(max-width:1150px){.navigation{gap:17px}}
+@media(min-width:651px) and (max-width:1060px){.masthead{align-items:flex-start;flex-direction:column;gap:12px;padding:20px 0 16px}.navigation{justify-content:flex-start;gap:9px 17px}}
+@media(min-width:651px) and (max-width:805px){.navigation{display:grid;grid-template-columns:repeat(5,max-content);justify-items:start;gap:8px 22px}}
 @media(max-width:650px){.footer{flex-direction:column;gap:6px}}
